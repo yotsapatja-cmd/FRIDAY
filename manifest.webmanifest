@@ -1,7 +1,7 @@
 {
   "name": "FRIDAY Personal AI",
   "short_name": "FRIDAY",
-  "description": "ผู้ช่วย AI ส่วนตัวภาษาไทย",
+  "description": "ผู้ช่วย AI ส่วนตัวภาษาไทย พร้อมแชทต่อเนื่อง เสียงสนทนา และวิเคราะห์ไฟล์",
   "lang": "th",
   "start_url": "./",
   "scope": "./",
